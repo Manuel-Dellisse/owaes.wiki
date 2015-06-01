@@ -34,7 +34,13 @@ Conflicts happens while merging or pulling changes.<br>
 Example of a conflict:<br>
 ![Conflicted file](https://i.imgur.com/dYgDQOM.png)
 
-Everything between "<<<<<<<" and "========" are your current changes and everything between "======" and ">>>>>>>" are the changes that failed to merge.
+Everything between "<<<<<<<" and "========" are your current changes and everything between "======" and ">>>>>>>" are the changes that failed to merge.<br>
+
+Following commands can help you resolve your conflicts.<br>
+`git log` <= shows the log of commits<br>
+`git show COMMIT_HASH` <= shows what changes were made in a given commit<br>
+`git diff` <= current changes you have made in the repository<br>
+`git mergetool` <= fix a conflict (with system's default graphical diff tool)
 
 Alternative: <br>
 Merge 0-work into 1-dev.<br>
