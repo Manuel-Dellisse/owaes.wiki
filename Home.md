@@ -6,7 +6,7 @@ What is OWAES?
 * [Sponsors](#)
 
 Getting started
-* [Setting up a development environment](#)
+* [Setting up a development environment](Setting-up-a-development-environment)
 * [Using Git](#)
 * [Reporting a bug](#)
 
