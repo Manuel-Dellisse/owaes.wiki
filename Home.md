@@ -7,7 +7,7 @@ What is OWAES?
 
 Getting started
 * [Setting up a development environment](Setting-up-a-development-environment)
-* [Using Git](#)
+* [Using Git](using-git)
 * [Reporting a bug](#)
 
 Contributing
