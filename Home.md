@@ -1,0 +1,16 @@
+Welcome to the OWAES wiki!
+
+What is OWAES?
+* [Who?](#)
+* [Why?/Goal?](#)
+* [Sponsors](#)
+
+Getting started
+* [Setting up a development environment](#)
+* [Using Git](#)
+* [Reporting a bug](#)
+
+Contributing
+* [Guidelines for accepting pull requests](*)
+
+More information at [FAQ](*).
