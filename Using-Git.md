@@ -1,0 +1,48 @@
+# Using Git
+## Committing changes
+Making changes to the repository is one thing but the other is to share your changes with your collaborators. This will take you through the necessary steps to publish your changes on Github.<br>
+
+After making changes to the repository you will need to stage then.<br>
+`git add <file>` (if you want to choose the files you want to commit)<br>
+`git add <file -f` (if you want to be able to commit ignored files)<br>
+`git add .` (the dot is to stage every changed file)<br>
+`git add . -f` (this will add every changed file and inclusive ignored files)<br>
+
+`git reset HEAD <file>` (unstage chosen files)<br>
+`git reset HEAD` (unstage all files)<br>
+
+After staging you can commit your changes and push then to Github afterwards.<br>
+
+`git commit`
+`git push`
+
+Note:<br>
+Each time you execute `git commit` an editor will be prompt where you can write your commit message.<br>
+
+The very first time you commit, you will be given the opportunity to change your committer information.<br>
+
+`git config -global user.name "Your Name"`<br>
+`git config -global user.email you@example.com`
+
+## Merging branches and resolving conflicts
+How to merge branches and manually resolve conflicts.<br>
+
+Merging branches can be done on Github the same way as making pull requests.<br>
+Practical information: https://help.github.com/articles/creating-a-pull-request/<br>
+
+Conflicts happens while merging or pulling changes.<br>
+
+Alternative: <br>
+Merge 0-work into 1-dev.<br>
+
+`git checkout 1-dev`<br>
+`git merge 0-work`
+
+## Creating a new branch
+How to create a new branch
+
+Go on Github click where you switch branches, write the name of your branch and press ENTER key.<br>
+
+Or just type following commands:<br>
+`git branch <name>`<br>
+`git checkout <branch>`
