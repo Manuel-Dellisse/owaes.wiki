@@ -20,9 +20,9 @@ Installing on Mac: Open the DMG-Image and double click on the image to start the
 
 After installing and moving the repository in your web server, you will have to change the user rights of the following folders.<br>
 
-`chmod 755 cache/` or `chmod u=rwx,g=wx,o=wx cache/`<br>
-`chmod 755 upload/` or `chmod u=rwx,g=wx,o=wx upload/`<br>
-`chmod 755 settings/` or `chmod u=rwx,g=wx,o=wx settings/`<br>
+`chmod 777 cache/` or `chmod u=rwx,g=rwx,o=rwx cache/`<br>
+`chmod 777 upload/` or `chmod u=rwx,g=rwx,o=rwx upload/`<br>
+`chmod 777 settings/` or `chmod u=rwx,g=rwx,o=rwx settings/`<br>
 
 Alternatives are:<br>
 USB webserver (Windows): [http://www.usbwebserver.net/](http://www.usbwebserver.net/)<br>
