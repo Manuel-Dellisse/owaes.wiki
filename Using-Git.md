@@ -31,6 +31,11 @@ Practical information: https://help.github.com/articles/creating-a-pull-request/
 
 Conflicts happens while merging or pulling changes.<br>
 
+Example of a conflict:<br>
+![Conflicted file](https://imgur.com/dYgDQOM)
+
+Everything between "<<<<<<" and "========" are your changes and everything between "======" and ">>>>>>>" are the changes that failed to merge.
+
 Alternative: <br>
 Merge 0-work into 1-dev.<br>
 
