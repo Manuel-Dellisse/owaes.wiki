@@ -1,5 +1,4 @@
-# Using Git
-## Committing changes
+# Committing changes
 Making changes to the repository is one thing but the other is to share your changes with your collaborators. This will take you through the necessary steps to publish your changes on Github.<br>
 
 After making changes to the repository you will need to stage then.<br>
@@ -24,7 +23,7 @@ The very first time you commit, you will be given the opportunity to change your
 `git config -global user.name "Your Name"`<br>
 `git config -global user.email you@example.com`
 
-## Merging branches and resolving conflicts
+# Merging branches and resolving conflicts
 How to merge branches and manually resolve conflicts.<br>
 
 Merging branches can be done on Github the same way as making pull requests.<br>
@@ -38,7 +37,7 @@ Merge 0-work into 1-dev.<br>
 `git checkout 1-dev`<br>
 `git merge 0-work`
 
-## Creating a new branch
+# Creating a new branch
 How to create a new branch
 
 Go on Github click where you switch branches, write the name of your branch and press ENTER key.<br>
