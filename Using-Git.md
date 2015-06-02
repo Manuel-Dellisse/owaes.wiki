@@ -12,8 +12,8 @@ Be careful, because `git rm` actually deletes files from your system and unstagi
 To recover you will need to download the missing files from Github.<br>
 I recommend deleting your files from the system, so not with Git. And use `git status` to list all your removed files.<br>
 
-`git rm <file>` (removes/stages deleted files)
-`git rm <file> -r` (removes/stages deleted directories and everything inside)
+`git rm <file>` (removes/stages deleted files)<br>
+`git rm <file> -r` (removes/stages deleted directories and everything inside)<br>
 
 `git reset HEAD <file>` (unstage chosen files)<br>
 `git reset HEAD` (unstage all files)<br>
