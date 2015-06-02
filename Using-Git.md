@@ -32,7 +32,7 @@ The very first time you commit, you will be given the opportunity to change your
 `git config -global user.name "Your Name"`<br>
 `git config -global user.email you@example.com`<br>
 
-When this is done you can modify your previous commit to apply the new author.
+When this is done you can modify your previous commit to apply the new author.<br>
 `git commit --amend --reset-author`
 
 # Merging branches and resolving conflicts
