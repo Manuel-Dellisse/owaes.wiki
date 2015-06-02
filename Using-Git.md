@@ -1,16 +1,24 @@
 # Committing changes
 Making changes to the repository is one thing but the other is to share your changes with your collaborators. This will take you through the necessary steps to publish your changes on Github.<br>
 
-After making changes to the repository you will need to stage then.<br>
+After making changes to the repository you will need to stage them.<br>
 `git add <file>` (if you want to choose the files you want to commit)<br>
 `git add <file -f` (if you want to be able to commit ignored files)<br>
 `git add .` (the dot is to stage every changed file)<br>
 `git add . -f` (this will add every changed file and inclusive ignored files)<br>
 
+There is one exception about staging changes, and that is when you delete files.<br>
+Be careful, because `git rm` actually deletes files from your system and unstaging won't bring it back.<br>
+To recover you will need to download the missing files from Github.<br>
+I recommend deleting your files from the system, so not with Git. And use `git status` to list all your removed files.<br>
+
+`git rm <file>` (removes/stages deleted files)
+`git rm <file> -r` (removes/stages deleted directories and everything inside)
+
 `git reset HEAD <file>` (unstage chosen files)<br>
 `git reset HEAD` (unstage all files)<br>
 
-After staging you can commit your changes and push then to Github afterwards.<br>
+After staging you can commit your changes and push them to Github afterwards.<br>
 
 `git commit`
 `git push`
@@ -42,17 +50,19 @@ Following commands can help you resolve your conflicts.<br>
 `git diff` <= current changes you have made in the repository<br>
 `git mergetool` <= fix a conflict (with system's default graphical diff tool)
 
-Alternative: <br>
+Alternative:<br>
 Merge 0-work into 1-dev.<br>
 
 `git checkout 1-dev`<br>
 `git merge 0-work`
 
 # Creating a new branch
-How to create a new branch
-
 Go on Github click where you switch branches, write the name of your branch and press ENTER key.<br>
 
 Or just type following commands:<br>
 `git branch <name>`<br>
 `git checkout <branch>`
+
+# Update local repository
+`git fetch` <= loads changes from the upstream<br>
+`git pull` <= downloads and applies the changes to your local repository
