@@ -31,5 +31,6 @@ Contributing
 Documentation
 * [Everything to know about the database](#)
 * [Website file structure](#)
+* [Git scenario's with screenshots](#)
 
 More information at [FAQ](*).
