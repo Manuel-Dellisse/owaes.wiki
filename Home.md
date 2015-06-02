@@ -28,4 +28,8 @@ master: [https://start.owaes.org](https://start.owaes.org) (end version with sta
 Contributing
 * [Guidelines for accepting pull requests](*)
 
+Documentation
+* [Everything to know about the database](#)
+* [Website file structure](#)
+
 More information at [FAQ](*).
