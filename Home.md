@@ -29,8 +29,8 @@ Contributing
 * [Guidelines for accepting pull requests](*)
 
 Documentation
-* [Everything to know about the database](#)
-* [Website file structure](#)
-* [Git scenario's with screenshots](#)
+* [Everything to know about the database](https://github.com/Manuel-Dellisse/owaes/blob/master/documentations/Documentation_OWAES-Database.pdf)
+* [Website file structure](https://github.com/Manuel-Dellisse/owaes/blob/master/documentations/Documentation_OWAES-Structure.pdf)
+* [Git scenario's with screenshots](https://github.com/Manuel-Dellisse/owaes/blob/master/documentations/git-doc.pdf)
 
 More information at [FAQ](*).
