@@ -11,7 +11,7 @@ There is one exception about staging changes, and that is when you delete files.
 Be careful, because `git rm` actually deletes files from your system and unstaging won't bring it back.<br>
 To recover you will need to download the missing files from Github.<br>
 I recommend deleting your files from the system, so not with Git. And use `git status` to list all your removed files.<br>
-A little advice is using as much as possible `git status` because it shows in what state your repository is.
+A little advice is using as much as possible `git status` because it shows in what state your repository currently is.
 
 `git rm <file>` (removes/stages deleted files)<br>
 `git rm <file> -r` (removes/stages deleted directories and everything inside)<br>
