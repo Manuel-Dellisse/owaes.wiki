@@ -6,12 +6,13 @@ What is OWAES?
 * [Sponsors](#)
 
 Getting started<br>
-1. Repository structure
-⋅⋅⋅The repository has 4 branches “0-work”, “1-dev”, “2-beta” & “master”.
-⋅⋅⋅0-work is where developers will work on. Which means, every collaborator must work on this branch.
-⋅⋅⋅1-dev is used when 0-work has working code by merging 0-work into 1-dev.
-⋅⋅⋅2-beta is used the same way as 1-dev if the code on 1-dev has passed the tests.
-⋅⋅⋅And last the master branch will contain code from 2-beta after satisfying tests.
+
+1. Repository structure<br>
+The repository has 4 branches “0-work”, “1-dev”, “2-beta” & “master”.<br>
+0-work is where developers will work on. Which means, every collaborator must work on this branch.<br>
+1-dev is used when 0-work has working code by merging 0-work into 1-dev.<br>
+2-beta is used the same way as 1-dev if the code on 1-dev has passed the tests.<br>
+And last the master branch will contain code from 2-beta after satisfying tests.<br>
 
 2. Deployments<br>
 Each branch represents a state and are deployed on different domains with different databases.<br>
