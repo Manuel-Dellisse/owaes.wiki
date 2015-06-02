@@ -6,3 +6,5 @@ With HTTPS: `git clone -b 0-work --single-branch https://github.com/owaes/owaes.
 With SSH: `git clone -b 0-work --single-branch git@github.com:owaes/owaes.git`<br>
 
 Practical information about pull requests: [https://help.github.com/articles/creating-a-pull-request/](https://help.github.com/articles/creating-a-pull-request/)
+
+If you haven't read it, yet. You can find the necessary commands to start developing in using Git. And if it's not enough, you can use the git-documentation. Git-documentation goes through all the necessary steps from changing code to pushing the code in the repository with screenshots.
