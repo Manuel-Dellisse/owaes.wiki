@@ -9,9 +9,9 @@ The platform uses a complementary currency system only usable on the platform an
 You earn by completing work offers and by renting rooms or equipment.
 You can spend your earnings on courses and by hiring rooms or equiment.
 
-* [Who?](#)
-* [Why?/Goal?](#)
-* [Sponsors](#)
+* [Who](#)
+* [Goal](#)
+* [Partners](#)
 
 ##Getting started<br>
 
