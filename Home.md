@@ -10,8 +10,8 @@ You earn by completing work offers and by renting rooms or equipment.
 You can spend your earnings on courses and by hiring rooms or equiment.
 
 * [Who](Who)
-* [Goal](#)
-* [Partners](#)
+* [Goal](Goal)
+* [Partners](Partners)
 
 ##Getting started<br>
 
