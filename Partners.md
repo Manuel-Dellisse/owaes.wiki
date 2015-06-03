@@ -1,4 +1,4 @@
-* ESF-Agentschap Flanders
+* ESF-Agentschap Vlaanderen
 * Howest
 * Kamer van Koophandel West-Vlaanderen
 * Mentor
