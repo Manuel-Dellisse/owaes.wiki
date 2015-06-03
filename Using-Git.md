@@ -8,9 +8,11 @@ After making changes to the repository you will need to stage them.<br>
 `git add . -f` (this will add every changed file and inclusive ignored files)<br>
 
 There is one exception about staging changes, and that is when you delete files.<br>
-Be careful, because `git rm` actually deletes files from your system and unstaging won't bring it back.<br>
-To recover you will need to download the missing files from Github.<br>
-I recommend deleting your files from the system, so not with Git. And use `git status` to list all your removed files.<br>
+You can make use of `git rm` to delete your files, because it deletes and stages the changes at the same time.<br>
+If you made a mistake you can still recover by first unstaging your changes and then using `git checkout`.<br>
+
+`git checkout -- <file>` (will undo file changes)<br>
+
 A little advice is using as much as possible `git status` because it shows in what state your repository currently is.
 
 `git rm <file>` (removes/stages deleted files)<br>
