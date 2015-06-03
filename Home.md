@@ -31,7 +31,7 @@ master: [https://start.owaes.org](https://start.owaes.org) (end version with sta
 
 * [Setting up a development environment](Setting-up-a-development-environment)
 * [Using Git](using-git)
-* [Reporting a bug](#)
+* [Reporting a bug](https://github.com/owaes/owaes/issues)
 
 ##Contributing
 You can contribute by [forking OWAES](https://github.com/owaes/owaes#fork-destination-box) and sending pull requests afterwards.
