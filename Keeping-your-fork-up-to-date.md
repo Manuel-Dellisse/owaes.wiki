@@ -5,8 +5,8 @@ List the current configured remote repository for your fork.<br>
 Specify a new remote _upstream_ repository that will be synced with the fork.<br>
 `git remote add upstream <HTTPS/SSH>owaes/owaes.git`<br>
 
-Now you should have two extra entries in your configured remote list.<br>
-* upstream <url> (fetch)<br>
+Now you should have two extra entries in your configured remote list.
+* upstream <url> (fetch)
 * upstream <url> (push)<br>
 
 #Syncing a fork
