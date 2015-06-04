@@ -35,8 +35,8 @@ master: [https://start.owaes.org](https://start.owaes.org) (end version with sta
 
 ##Contributing
 You can contribute by forking OWAES and sending pull requests afterwards.
-* [Guidelines for accepting pull requests](Guidelines-for-accepting-pull-requests)
 * [Keeping your fork up-to-date](Keeping-your-fork-up-to-date)
+* [Guidelines for accepting pull requests](Guidelines-for-accepting-pull-requests)
 
 ##Documentation
 * [Everything to know about the database](https://github.com/Manuel-Dellisse/owaes/blob/master/documentations/Documentation_OWAES-Database.pdf)
