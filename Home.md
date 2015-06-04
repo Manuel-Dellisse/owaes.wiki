@@ -34,7 +34,7 @@ master: [https://start.owaes.org](https://start.owaes.org) (end version with sta
 * [Reporting a bug](https://github.com/owaes/owaes/issues)
 
 ##Contributing
-You can contribute by [forking OWAES](https://github.com/owaes/owaes#fork-destination-box) and sending pull requests afterwards.
+You can contribute by forking OWAES and sending pull requests afterwards.
 * [Guidelines for accepting pull requests](Guidelines-for-accepting-pull-requests)
 
 ##Documentation
