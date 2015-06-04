@@ -8,7 +8,7 @@ Cloning with SSH: `git clone -b 0-work --single-branch git@github.com:owaes/owae
 If you want to clone with SSH you will need to generate a RSA key pair. The public key will be registered on your Github account and the private key will be used by your SSH agent. On [generating ssh keys](https://help.github.com/articles/generating-ssh-keys) you will find the instructions on how to generate SSH keys, add the public key on your profile, run the SSH agent and add the private key in the agent on every platform.
 
 # Creating an experimental set-up
-An experimental set-up is required if you want to work on the project. There are many solutions for having a web server, you can downloads a full [solution stack](https://en.wikipedia.org/wiki/Solution_stack). Or you can build a virtual machine and install the required packages for yourself.<br>
+An experimental set-up is required if you want to work on the project. There are many solutions for having a web server, you can download a full [solution stack](https://en.wikipedia.org/wiki/Solution_stack). Or you can build a virtual machine and install the required packages for yourself.<br>
 
 Download, execute and follow the wizard.<br>
 XAMPP (Linux/Mac/Windows): [https://wwww.apachefriends.org/](https://www.apachefriends.org/)<br>
