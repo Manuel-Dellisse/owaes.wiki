@@ -21,4 +21,4 @@ Be sure to checkout the right branch for the merge!<br>
 Merge upstream/0-work into origin/0-work (current branch)<br>
 `git merge upstream/0-work`<br>
 
-Some conflicts might happen during the merge.
+Conflicts might happen during the merge.
