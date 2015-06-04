@@ -36,6 +36,7 @@ Push your commits in the upstream.<br>
 
 You can revert commits if mistakes were pushed.<br>
 `git revert <commit hash>`<br>
+Commit hashes can be found on Github or with `git log`.<br>
 
 Note:<br>
 Each time you execute `git commit` an editor will be prompt where you can write your commit message.<br>
