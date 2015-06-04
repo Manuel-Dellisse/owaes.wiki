@@ -21,10 +21,21 @@ A little advice is using as much as possible `git status` because it shows in wh
 `git reset HEAD <file>` (unstage chosen files)<br>
 `git reset HEAD` (unstage all files)<br>
 
-After staging you can commit your changes and push them to Github afterwards.<br>
-
+After staging you can commit your changes.<br>
 `git commit`<br>
-`git push`
+
+You can edit the commit message and you can add extra files if your commit was incomplete.<br>
+`git add`<br>
+`git commit --amend`<br>
+
+You can undo your commit and unstage your committed changes.<br>
+`git reset HEAD~`<br>
+
+Push your commits in the upstream.<br>
+`git push`<br>
+
+You can revert commits if mistakes were pushed.<br>
+`revert <commit hash>`<br>
 
 Note:<br>
 Each time you execute `git commit` an editor will be prompt where you can write your commit message.<br>
