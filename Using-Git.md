@@ -25,7 +25,7 @@ After staging you can commit your changes.<br>
 `git commit`<br>
 
 You can edit the commit message and you can add extra files if your commit was incomplete.<br>
-`git add`<br>
+`git add ...`<br>
 `git commit --amend`<br>
 
 You can undo your commit and unstage your committed changes.<br>
@@ -35,7 +35,7 @@ Push your commits in the upstream.<br>
 `git push`<br>
 
 You can revert commits if mistakes were pushed.<br>
-`revert <commit hash>`<br>
+`git revert <commit hash>`<br>
 
 Note:<br>
 Each time you execute `git commit` an editor will be prompt where you can write your commit message.<br>
