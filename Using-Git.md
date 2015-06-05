@@ -58,7 +58,7 @@ Practical information: https://help.github.com/articles/creating-a-pull-request/
 Conflicts happens while merging or pulling changes.<br>
 
 Example of a conflict:<br>
-![Conflicted file](https://i.imgur.com/dYgDQOM.png)
+![Conflicted file](images/conflict-file.png)
 
 Everything between "<<<<<<<" and "========" are your current changes and everything between "======" and ">>>>>>>" are the changes that failed to merge.<br>
 
