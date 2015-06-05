@@ -75,11 +75,17 @@ Merge 0-work into 1-dev.<br>
 `git merge 0-work`
 
 # Creating a new branch
-Go on Github click where you switch branches, write the name of your branch and press ENTER key.<br>
+If you want a public branch go on Github click where you switch branches, write the name of your branch and press ENTER key.<br>
 
-Or just type following commands:<br>
+You can also make branches on your local repository first. For instance if you are working on something and you don't want to merge yet.<br>
 `git branch <name>`<br>
-`git checkout <branch>`
+`git checkout <branch>`<br>
+
+Or combine previous commands:<br>
+`git checkout -b <branch>`<br>
+
+# Push a brand new branch
+`git push <remote> <branch>`<br>
 
 # Update local repository
 `git fetch` <= loads changes from the upstream<br>
